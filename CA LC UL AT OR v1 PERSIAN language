@@ -1,0 +1,174 @@
+#include <iostream>
+#include <cmath>
+#include <limits>
+
+using namespace std;
+
+void showmenu(){
+    cout << "^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^" << endl;
+    cout << "&            Ca Lc Ul At Or        &" << endl;
+    cout << "!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!" << endl;
+    cout << "!            jam kardan    1       !" << endl;
+    cout << "!            tafrig kardan 2       !" << endl;
+    cout << "!            zarb kardan   3       !" << endl;
+    cout << "!            tagsim kardan 4       !" << endl;
+    cout << "!            tavan         5       !" << endl;
+    cout << "!            jazr          6       !" << endl;
+    cout << "!            log           7       !" << endl;
+    cout << "!            sin           8       !" << endl;
+    cout << "!            cos           9       !" << endl;
+    cout << "!            siktir        00      !" << endl;
+    cout << "!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!" << endl;
+    cout << "your choice ====> ";
+
+}
+
+int main() {
+    int choice;
+    double a, b, result;
+
+    do {
+        showmenu();
+        cin >> choice;
+
+
+        if (cin.fail()){
+            cin.clear();
+            cin.ignore(numeric_limits<streamsize>::max(), '\n');
+
+            cout << "kossher zadi ke adad bezan binamos" << endl;
+
+            continue;
+        }
+        switch (choice) { 
+            case 1 :
+                cout << "adade aval";
+                cin >> a; 
+                cout << "adade dovom";
+                cin >> b;
+                result = a + b;
+
+                cout << "javab : " << a << "+" << b << "=" << result << endl;
+                break;
+            
+            case 2 :
+                cout << "adade aval";
+                cin >> a;
+                cout << "adade dovom";
+                cin >> b;
+                result = a - b;
+
+                cout << "javab : " << a << "-" << b << "=" << result << endl;
+
+                break;
+            case 3 :
+                cout << "adade aval";
+                cin >> a;
+                cout << "adade dovom";
+                cin >> b;
+                result = a * b;
+
+                cout << "javab : " << a << "*" << b << "=" << result << endl;
+
+                break;
+            case 4 :
+                cout << "adade aval : ";
+                cin >> a ; 
+                cout << "adade dovom";
+                cin >> b;
+                if (b == 0){
+                    cout << "error:tegsim barsefr emkan pazir nist!!" << endl;
+                    break;
+                } else {
+                    result = a / b;
+                    cout << "javab" << a << "/" << b << "=" << result << endl;
+
+                    break;
+                }
+            case 5 :
+                cout << "adade aval";
+                cin >> a;
+                cout << "adade dovom ";
+                cin >> b;
+                result = pow(a ,b );
+
+                cout << "javab : " << a << "  betavan " << b << "= " << result << endl;
+                
+                break;
+            case 6 :
+                cout << "adade morede nazare : ";
+                cin >> a;
+                if (a < 0) {
+                    cout << "jazre manfi nadarim" << endl;
+                    break;
+                } else {
+                    result = sqrt(a);
+
+                    cout << "vabab : " << "sqrt(a) = " << result << endl;
+                
+                    break;
+                }
+            case 7 :
+                cout << "adade morede nazare : ";
+                cin >> a;
+                
+                if (a <= 0) {
+                    cout << "log faghat mosbat fagat darim " << endl; 
+                } else {
+                    result = log10(a);
+                    cout << "javab : " << "log10(" << a << ")  = " << result << endl;
+
+                }
+                break;
+            case 8 :
+                cout << "adade morde nazare";
+                cin >> a;
+                result = sin(a * M_PI / 180.0);
+
+                cout << "javabe sin : " << a << " =" << result << endl;
+                
+                break;
+            case 9 : 
+                cout << "adade morde nazar";
+                cin >> a;
+                result = cos(a * M_PI / 180.0);
+                
+                cout << "javabe cos : " << a << " =" << result << endl;
+
+                break;
+            case 00 : 
+                cout << "siktirrrrrrrrr";
+                break;
+
+            default:
+                    
+                cout << "gozine na motabar ast faghat az adade 1 ta 9 va 00 baraye khoroj" << endl;
+
+        }
+
+    } while (choice != 00);
+    return 0;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+// kiram to madera rahbare jende
